@@ -1,0 +1,9 @@
+# personal financial data, never commit
+*.db
+*.db-*
+*.csv
+csvimports/
+
+.venv/
+__pycache__/
+.DS_Store
